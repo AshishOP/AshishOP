@@ -22,11 +22,11 @@
 
 ```typescript
 const ashish = {
-    current_focus: "Ragebait Clothing (E-commerce Architecture)",
+    current_focus: "DukanOS (E-commerce Architecture)",
     
     tech_stack: {
         languages: ["TypeScript", "Python", "JavaScript"],
-        frameworks: ["React", "Next.js", "Django"],
+        frameworks: ["React", "TailwindCSS", "Flask"],
         architecture: "Serverless & Microservices"
     },
 
