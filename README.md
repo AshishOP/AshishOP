@@ -22,7 +22,7 @@
 
 ```typescript
 const ashish = {
-    current_focus: "DukanOS (E-commerce Architecture)",
+    current_focus: "Authent8 (AI powered DevSecOps tool)",
     
     tech_stack: {
         languages: ["TypeScript", "Python", "JavaScript"],
